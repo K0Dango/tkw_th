@@ -1,0 +1,6 @@
+com\nhk\tkw_b2\tkwUtils.class
+com\nhk\pojo\Category.class
+com\nhk\repositories\impl\CategoryRepositoryImpl.class
+com\nhk\pojo\Product.class
+com\nhk\repositories\impl\ProductRepositoryImpl.class
+com\nhk\tkw_b2\Tkw_b2.class
